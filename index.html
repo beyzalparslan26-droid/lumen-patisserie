@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lumen Patisserie | Uzaydan ilham alan pastalar</title>
+  <meta name="description" content="Beşiktaş'ta uzaydan ilham alan imza tatlılar, hamur işleri, çikolatalar ve özel gün pastaları.">
+  <meta name="theme-color" content="#241d37">
+  <meta property="og:title" content="Lumen Patisserie">
+  <meta property="og:description" content="Bir tabak, koca bir evren.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://beyzalparslan26-droid.github.io/lumen-patisserie/assets/paylasim.jpg">
+  <link rel="icon" href="assets/ikon-sekme.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400&family=Nunito+Sans:opsz,wght@6..12,400;6..12,700&display=swap">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+  <header class="ust">
+    <a class="logo" href="#giris"><img src="assets/logo-nav.png" alt="Lumen Patisserie"></a>
+    <input class="gizli" type="checkbox" id="menu-ac" aria-label="Menüyü aç veya kapat">
+    <label class="hamburger" for="menu-ac"><span></span><span></span><span></span></label>
+    <nav class="ana-menu" aria-label="Ana menü">
+      <ul class="menu">
+        <li><a href="#imza">İmza tatlılarımız</a></li>
+        <li><a href="#favoriler">Menü</a></li>
+        <li><a href="#atolye">Atölye</a></li>
+        <li><a href="#ozel">Özel sipariş</a></li>
+        <li><a href="#ziyaret">Ziyaret</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <div class="gece">
+
+      <section class="giris" id="giris">
+        <img class="giris-resim" src="assets/hero-yildizli-pasta.webp" fetchpriority="high" alt="Üzerinde ışıklı altın yıldızlar olan siyah pasta">
+        <div class="kap giris-metin">
+          <h1>Bir tabak,<br>koca bir evren.</h1>
+          <p>Hayal gücümüzü tabağınıza resmediyoruz.</p>
+          <a class="dugme isik" href="#favoriler"><img src="assets/ikon-ok.svg" alt="" width="20" height="14"><span>Menüyü keşfedin</span></a>
+        </div>
+      </section>
+
+      <section class="kap rota" id="imza">
+        <h2>Lumen’e özgü</h2>
+        <div class="rota-alan">
+          <svg viewBox="0 0 1000 170" preserveAspectRatio="none" aria-hidden="true"><polyline points="100,50 300,120 500,50 700,120 900,50" vector-effect="non-scaling-stroke"/></svg>
+          <ul>
+          <li>
+            <img src="assets/visne.jpg" alt="Vişne Takımyıldızı">
+            <h3>Vişne Takımyıldızı</h3>
+            <p>Vişne, badem ve bitter çikolata</p>
+          </li>
+          <li>
+            <img src="assets/mor-yorunge.jpg" alt="Mor Yörünge">
+            <h3>Mor Yörünge</h3>
+            <p>Böğürtlen, vanilya ve ince çikolata</p>
+          </li>
+          <li>
+            <img src="assets/kutup.jpg" alt="Kutup Yıldızı">
+            <h3>Kutup Yıldızı</h3>
+            <p>Vanilyalı mus, fındık parçalı karamel ve çıtır kakaolu taban.</p>
+          </li>
+          <li>
+            <img src="assets/hilal.jpg" alt="Hilal Katları">
+            <h3>Hilal Katları</h3>
+            <p>Tereyağlı kruvasan katları ve ince bir frenk üzümü dolgusu.</p>
+          </li>
+          <li>
+            <img src="assets/ay-tozu.jpg" alt="Ay Tozu">
+            <h3>Ay Tozu</h3>
+            <p>Süt kreması, pirinç bisküvisi ve pudra şekeri.</p>
+          </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="kap cam koyu tat" aria-labelledby="tat-baslik">
+        <p class="etiket">Zevkinize göre</p>
+        <h2 id="tat-baslik">Tat haritası</h2>
+        <p>Tatlıdan ekşiye, hafiften yoğuna</p>
+        <div class="tat-duzen">
+          <ol class="tat-liste">
+            <li class="l1"><strong>Vişne Takımyıldızı</strong><span>Vişne, badem ve bitter çikolata</span></li>
+            <li class="l2"><strong>Mor Yörünge</strong><span>Böğürtlen, vanilya ve ince çikolata</span></li>
+            <li class="l3"><strong>Kutup Yıldızı</strong><span>Vanilyalı mus, fındıklı karamel ve kakao</span></li>
+            <li class="l4"><strong>Hilal Katları</strong><span>Tereyağlı kruvasan ve frenk üzümü</span></li>
+            <li class="l5"><strong>Ay Tozu</strong><span>Süt kreması ve pirinç bisküvisi</span></li>
+          </ol>
+          <figure>
+            <div class="harita" role="group" aria-label="İmza tatlıların tatlı–ekşi dengesine ve aroma yoğunluğuna göre konumları">
+              <span class="eksen ust-yazi">Yoğun aroma</span>
+              <span class="eksen alt-yazi">Hafif aroma</span>
+              <span class="eksen sol-yazi">Tatlı</span>
+              <span class="eksen sag-yazi">Ekşi</span>
+              <button class="nokta n1" type="button" aria-label="Vişne Takımyıldızı">01</button><span class="balon b1"><img src="assets/visne.jpg" alt="">Vişne Takımyıldızı</span>
+              <button class="nokta n2" type="button" aria-label="Mor Yörünge">02</button><span class="balon b2"><img src="assets/mor-yorunge.jpg" alt="">Mor Yörünge</span>
+              <button class="nokta n3" type="button" aria-label="Kutup Yıldızı">03</button><span class="balon b3"><img src="assets/kutup.jpg" alt="">Kutup Yıldızı</span>
+              <button class="nokta n4" type="button" aria-label="Hilal Katları">04</button><span class="balon b4"><img src="assets/hilal.jpg" alt="">Hilal Katları</span>
+              <button class="nokta n5" type="button" aria-label="Ay Tozu">05</button><span class="balon b5"><img src="assets/ay-tozu.jpg" alt="">Ay Tozu</span>
+            </div>
+            <figcaption>Konumlar örnek tariflere göre yaklaşık olarak gösterilmiştir.</figcaption>
+          </figure>
+        </div>
+      </section>
+    </div>
+
+    <div class="gun">
+      <section class="kap cam tezgah" id="favoriler">
+        <p class="etiket">Vitrinden</p>
+        <h2>Favorilerimiz</h2>
+        <div class="kartlar">
+          <article class="pastalar">
+            <img loading="lazy" src="assets/tezgah-pastalar.webp" width="787" height="531" alt="Halkalı gezegen biçimli pasta ve kesilmiş dilimi">
+            <div>
+              <h3>Pastalar</h3>
+              <ul>
+                <li><strong>Satürn</strong><b class="fiyat">₺320</b><span>Böğürtlenli mus ve vanilyalı bisküvi</span></li>
+                <li><strong>Gece Yarısı</strong><b class="fiyat">₺290</b><span>Yoğun kakao, bitter krema ve altın yıldızlar</span></li>
+                <li><strong>Samanyolu</strong><b class="fiyat">₺280</b><span>Beyaz çikolata ve frambuaz</span></li>
+              </ul>
+            </div>
+          </article>
+          <article class="hamur">
+            <img loading="lazy" src="assets/tezgah-hamur.webp" width="858" height="531" alt="Kruvasan, vişneli yıldız ve çikolatalı çörek">
+            <div>
+              <h3>Hamur işleri</h3>
+              <ul>
+                <li><strong>Bademli kruvasan</strong><b class="fiyat">₺160</b><span>Badem kreması ve kavrulmuş badem</span></li>
+                <li><strong>Vişneli yıldız</strong><b class="fiyat">₺170</b><span>Kat kat hamur ve vişne dolgusu</span></li>
+                <li><strong>Çikolatalı çörek</strong><b class="fiyat">₺150</b><span>Kat kat hamur ve eritilmiş çikolata</span></li>
+              </ul>
+            </div>
+          </article>
+          <article class="cikolata">
+            <img loading="lazy" src="assets/tezgah-cikolata.webp" width="557" height="531" alt="Gezegen ve yıldız biçimli çikolatalar">
+            <div>
+              <h3>Çikolatalar</h3>
+              <ul>
+                <li><strong>Gezegen bonbonlar</strong><b class="fiyat">₺240</b><span>Renkli kakao yağı ve yumuşak ganaj</span></li>
+                <li><strong>Yıldız çikolata</strong><b class="fiyat">₺90</b><span>Bitter çikolata ve altın varak</span></li>
+                <li><strong>Fındık pralin</strong><b class="fiyat">₺80</b><span>Kavrulmuş fındık ve sütlü çikolata</span></li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="kap atolye" id="atolye">
+        <img loading="lazy" src="assets/atolye.jpg" alt="Atölyede pasta süsleyen şef">
+        <div>
+          <p class="etiket">İmalattan tabağınıza</p>
+          <h2>Lumen Atölyesi</h2>
+          <p class="atolye-metin">Pastalarımız, hamur işlerimiz ve çikolatalarımız ilhamını evrenden alıyor. Atölyemizde meyvenin hafif ekşiliğine, tereyağının sıcak kokusuna ve kakaonun derin tadına yer açan tarifler hazırlıyoruz.</p>
+        </div>
+      </section>
+
+      <section class="ozel" id="ozel">
+        <div class="ozel-ust">
+          <p class="etiket">Size özel</p>
+          <div class="ozel-baslik">
+            <h2>Özel gün pastaları</h2>
+            <p>Sizin için konsept pastalar üretiyoruz.</p>
+            <a class="dugme" href="#siparis"><img src="assets/ikon-telefon.svg" alt="" width="20" height="20">İletişime geçin</a>
+          </div>
+          <ol class="adimlar">
+            <li>
+              <img src="assets/kemer-takvim.svg" alt="" width="56" height="130">
+              <h3>Paylaşın</h3>
+              <p>Kutlama tarihini ve davetli sayısını paylaşın.</p>
+            </li>
+            <li>
+              <img src="assets/kemer-pasta.svg" alt="" width="56" height="130">
+              <h3>Tarif edin</h3>
+              <p>Sevdiğiniz tatları anlatın veya örnek bir fotoğraf gönderin.</p>
+            </li>
+            <li>
+              <img src="assets/kemer-kutu.svg" alt="" width="56" height="130">
+              <h3>Planlayalım</h3>
+              <p>Teslim gününü ve saatini birlikte netleştirelim.</p>
+            </li>
+          </ol>
+        </div>
+
+        <fieldset class="galeri">
+          <legend class="gizli">Kutlama türünü seçin</legend>
+          <input class="gizli" type="radio" name="galeri" id="g1" aria-label="Doğum günü">
+          <input class="gizli" type="radio" name="galeri" id="g2" aria-label="Cinsiyet partisi">
+          <input class="gizli" type="radio" name="galeri" id="g3" aria-label="Baby shower" checked>
+          <input class="gizli" type="radio" name="galeri" id="g4" aria-label="Kurumsal organizasyonlar">
+          <input class="gizli" type="radio" name="galeri" id="g5" aria-label="Söz ve nişan">
+          <input class="gizli" type="radio" name="galeri" id="g6" aria-label="Düğün">
+
+          <div class="sahne">
+            <div class="slayt uzak s1"><img loading="lazy" src="assets/dogum.jpg" alt=""></div>
+            <div class="slayt uzak s2"><img loading="lazy" src="assets/cinsiyet.jpg" alt=""></div>
+            <div class="slayt uzak s3"><img loading="lazy" src="assets/baby.jpg" alt=""></div>
+            <div class="slayt uzak s4"><img loading="lazy" src="assets/kurumsal.jpg" alt=""></div>
+            <div class="slayt uzak s5"><img loading="lazy" src="assets/nisan.jpg" alt=""></div>
+            <div class="slayt uzak s6"><img loading="lazy" src="assets/dugun.jpg" alt=""></div>
+
+            <figure class="slayt s1">
+              <img loading="lazy" src="assets/dogum.jpg" alt="Doğum günü kutlaması">
+              <label class="sec" for="g1"></label>
+              <figcaption><b>Doğum günü</b><a class="dugme" href="#siparis">İletişime geçin<img src="assets/ikon-ok.svg" alt="" width="20" height="14"></a></figcaption>
+            </figure>
+            <figure class="slayt s2">
+              <img loading="lazy" src="assets/cinsiyet.jpg" alt="Cinsiyet partisi">
+              <label class="sec" for="g2"></label>
+              <figcaption><b>Cinsiyet partisi</b><a class="dugme" href="#siparis">İletişime geçin<img src="assets/ikon-ok.svg" alt="" width="20" height="14"></a></figcaption>
+            </figure>
+            <figure class="slayt s3">
+              <img loading="lazy" src="assets/baby.jpg" alt="Baby shower kutlaması">
+              <label class="sec" for="g3"></label>
+              <figcaption><b>Baby shower</b><a class="dugme" href="#siparis">İletişime geçin<img src="assets/ikon-ok.svg" alt="" width="20" height="14"></a></figcaption>
+            </figure>
+            <figure class="slayt s4">
+              <img loading="lazy" src="assets/kurumsal.jpg" alt="Kurumsal organizasyon">
+              <label class="sec" for="g4"></label>
+              <figcaption><b>Kurumsal organizasyonlar</b><a class="dugme" href="#siparis">İletişime geçin<img src="assets/ikon-ok.svg" alt="" width="20" height="14"></a></figcaption>
+            </figure>
+            <figure class="slayt s5">
+              <img loading="lazy" src="assets/nisan.jpg" alt="Söz ve nişan kutlaması">
+              <label class="sec" for="g5"></label>
+              <figcaption><b>Söz &amp; nişan</b><a class="dugme" href="#siparis">İletişime geçin<img src="assets/ikon-ok.svg" alt="" width="20" height="14"></a></figcaption>
+            </figure>
+            <figure class="slayt s6">
+              <img loading="lazy" src="assets/dugun.jpg" alt="Düğün pastası kesimi">
+              <label class="sec" for="g6"></label>
+              <figcaption><b>Düğün</b><a class="dugme" href="#siparis">İletişime geçin<img src="assets/ikon-ok.svg" alt="" width="20" height="14"></a></figcaption>
+            </figure>
+
+            <div class="oklar o1"><label class="ok geri" for="g6"><img src="assets/ikon-geri.svg" alt="" width="18" height="18"></label><label class="ok ileri" for="g2"><img src="assets/ikon-ileri.svg" alt="" width="18" height="18"></label></div>
+            <div class="oklar o2"><label class="ok geri" for="g1"><img src="assets/ikon-geri.svg" alt="" width="18" height="18"></label><label class="ok ileri" for="g3"><img src="assets/ikon-ileri.svg" alt="" width="18" height="18"></label></div>
+            <div class="oklar o3"><label class="ok geri" for="g2"><img src="assets/ikon-geri.svg" alt="" width="18" height="18"></label><label class="ok ileri" for="g4"><img src="assets/ikon-ileri.svg" alt="" width="18" height="18"></label></div>
+            <div class="oklar o4"><label class="ok geri" for="g3"><img src="assets/ikon-geri.svg" alt="" width="18" height="18"></label><label class="ok ileri" for="g5"><img src="assets/ikon-ileri.svg" alt="" width="18" height="18"></label></div>
+            <div class="oklar o5"><label class="ok geri" for="g4"><img src="assets/ikon-geri.svg" alt="" width="18" height="18"></label><label class="ok ileri" for="g6"><img src="assets/ikon-ileri.svg" alt="" width="18" height="18"></label></div>
+            <div class="oklar o6"><label class="ok geri" for="g5"><img src="assets/ikon-geri.svg" alt="" width="18" height="18"></label><label class="ok ileri" for="g1"><img src="assets/ikon-ileri.svg" alt="" width="18" height="18"></label></div>
+          </div>
+
+          <div class="cizgiler" aria-hidden="true">
+            <label for="g1"></label><label for="g2"></label><label for="g3"></label>
+            <label for="g4"></label><label for="g5"></label><label for="g6"></label>
+          </div>
+        </fieldset>
+
+        <div class="ozel-ust siparis" id="siparis">
+          <div>
+            <h3>Pastanızı birlikte planlayalım</h3>
+            <p>Siparişlerinizi telefonla ve WhatsApp’tan alıyoruz.</p>
+          </div>
+          <p class="siparis-yol">
+            <a class="dugme" href="tel:+900000000000"><img src="assets/ikon-telefon.svg" alt="" width="20" height="20">Telefonla arayın</a>
+            <a class="dugme" href="https://wa.me/900000000000" target="_blank" rel="noopener"><img src="assets/ikon-whatsapp.svg" alt="" width="20" height="20">WhatsApp’tan yazın</a>
+          </p>
+        </div>
+      </section>
+
+      <section class="kap cam acik ziyaret" id="ziyaret" aria-labelledby="bulten-baslik">
+        <img class="sos" loading="lazy" src="assets/visne-sosu.svg" width="532" height="232" alt="">
+        <div class="bilgiler">
+          <div><h3>Çalışma saatleri</h3><p>Salı–Pazar · 07.00–18.00</p><p>Pazartesi kapalı</p></div>
+          <div><h3>Bizi bulun</h3><p>Beşiktaş / İstanbul</p><p><a href="#">Yol tarifi alın ↗</a></p></div>
+          <div><h3>Kafe</h3><p>Gün boyu kahve, sıcak çikolata ve çay.</p><p>Yanına vitrinden bir tatlı seçin.</p></div>
+          <div><h3>Bizi takip edin</h3><p><a href="#">Instagram</a></p><p><a href="#">Facebook</a></p></div>
+        </div>
+
+        <div class="bulten">
+          <div>
+            <h2 id="bulten-baslik">Lumen’den mektuplar</h2>
+            <p>Tezgâha yeni çıkanı ilk siz duyun: yeni imza tatlıları, mevsim meyveleriyle sınırlı üretimler, bayram ve yılbaşı ön sipariş günleri, mektup okurlarına özel indirimler ve atölyeden küçük notlar. Yılda yalnızca birkaç mektup; hepsi taze, hepsi kısa.</p>
+          </div>
+          <form action="#abone-tamam">
+            <label for="eposta">E-posta adresiniz</label>
+            <div>
+              <input type="email" id="eposta" placeholder="ornek@eposta.com" autocomplete="email" required>
+              <button class="dugme" type="submit">Abone olun</button>
+            </div>
+          </form>
+          <p class="tamam" id="abone-tamam" role="status">Aramıza hoş geldiniz. İlk mektubumuz yakında sizde.</p>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="alt" id="iletisim">
+    <div class="kap alt-duzen">
+      <div>
+        <img loading="lazy" src="assets/logo-nav.png" alt="Lumen Patisserie">
+      </div>
+      <nav aria-label="Pastanemiz">
+        <h3>Pastanemiz</h3>
+        <ul><li><a href="#imza">İmza tatlılarımız</a></li><li><a href="#favoriler">Menü</a></li><li><a href="#ziyaret">Ziyaret</a></li></ul>
+      </nav>
+      <nav aria-label="Sipariş">
+        <h3>Sipariş</h3>
+        <ul><li><a href="#ozel">Özel gün pastaları ve ikramlar</a></li><li><a href="#siparis">İletişime geçin</a></li></ul>
+      </nav>
+      <address>
+        <h3>İletişim</h3>
+        <ul><li><a href="tel:+900000000000">+90 000 000 00 00</a></li><li><a href="https://wa.me/900000000000" target="_blank" rel="noopener">WhatsApp</a></li><li><a href="mailto:lumen_patisserie@mail.com">lumen_patisserie@mail.com</a></li></ul>
+      </address>
+    </div>
+    <div class="kap alt-satir">
+      <p>&copy; 2026 Lumen Patisserie</p>
+      <p>Tasarım ve kodlama: <a href="https://www.behance.net/beyza-alparslan" target="_blank" rel="noopener">beyza-alparslan</a></p>
+    </div>
+  </footer>
+</body>
+</html>
