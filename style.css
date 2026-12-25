@@ -166,18 +166,6 @@ section { scroll-margin-top: 24px; }
   box-shadow: 0 12px 32px rgb(69 37 56 / 0.07);
 }
 
-/* ---------- Takımyıldızı ayracı ---------- */
-/* Su an sayfada yok; baska yerde yeniden kullanmak icin saklaniyor */
-.takim-cizgisi {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  height: 1px;
-  margin-bottom: 24px;
-  background-color: var(--altin);
-}
-.takim-cizgisi span { width: 8px; height: 8px; border-radius: 50%; background-color: var(--altin-acik); }
-
 /* ---------- Tat haritası ---------- */
 .tat-duzen { display: grid; grid-template-columns: 364px 1fr; gap: 28px; margin-top: 24px; }
 .tat-liste { --buyume: 1.05; counter-reset: tat; }
@@ -546,7 +534,6 @@ figcaption { font-size: 14px; line-height: 22px; }
 .ozel { margin-bottom: var(--bolum); }
 .ozel-ust { padding-inline: var(--ic); }
 .rota { margin-bottom: calc(var(--bolum) / 2); }
-.takim-cizgisi { margin-bottom: calc(var(--bolum) / 2); }
 .tat.cam { margin-bottom: 0; }
 .alt .kap { padding-inline: var(--ic); }
 /* Cizgi, ustundeki ve altindaki yazilarla ayni yerde baslar ve biter */
@@ -1250,20 +1237,24 @@ figcaption { font-size: 14px; line-height: 22px; }
 /* ---------- Bulten: tesekkur mesaji ---------- */
 /* Gonderince adres cubuguna #...-tamam eklenir; :target mesaji gosterir, formu gizler */
 .tamam {
-  --en: min(596px, 100%);
+  --en: min(612px, 100%);
   display: none;
   align-self: center;
   width: var(--en);
+  width: round(down, var(--en), 2px);
   margin-left: calc((100% - var(--en)) / 2); /* formdan bosalan alanin tam ortasi */
   margin-left: round(down, (100% - var(--en)) / 2, 1px);
-  padding: 16px 20px;
-  border-radius: 24px;
+  padding: 4px 12px;
   font: 400 22px/32px var(--font-baslik);
   text-align: center;
   text-wrap: balance;
-  background-color: rgb(224 184 255 / 0.5); /* tat haritasindaki acik mor (Hilal Katlari) */
+  /* Uclari eriyen serit: tat haritasindaki acik mor (Hilal Katlari) iki yanda zemine karisir */
+  background: linear-gradient(90deg, rgb(224 184 255 / 0), rgb(224 184 255 / 0.55) 12% 88%, rgb(224 184 255 / 0));
   scroll-margin-block: 200px;
 }
+.tamam span { display: inline-block; } /* sigmazsa ikinci cumle butun olarak alt satira iner */
+@media (max-width: 662px), (901px <= width <= 1352px) { .tamam { --en: min(384px, 100%); } } /* iki satirken serit yaziya gore daralir */
+@media (max-width: 480px) { .tamam { --en: min(324px, 100%); font-size: 18px; line-height: 28px; } }
 .tamam:target { display: block; }
 form:has(+ .tamam:target) { display: none; }
 @media (max-width: 600px) { .siparis { margin-top: 48px; } .siparis-yol, .siparis .dugme { width: 100%; } }
