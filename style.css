@@ -180,6 +180,9 @@ section { scroll-margin-top: 24px; }
 .tat-liste li::before { content: "0" counter(tat); position: absolute; left: 0; font-size: 12px; color: var(--altin-acik); }
 .tat-liste strong { display: block; font: 400 20px/26px var(--font-baslik); }
 .tat-liste span { font-size: 14px; }
+/* Satirin tamami noktasinin etiketi: iPhone duz satira dokunmayi saymaz, etikete dokununca nokta secilir */
+.tat-liste label { display: block; margin: -12px 0 -12px -40px; padding: 12px 0 12px 40px; cursor: inherit; }
+.tat-liste li::before { pointer-events: none; }
 
 .harita {
   position: relative;
