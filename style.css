@@ -1212,14 +1212,42 @@ figcaption { font-size: 14px; line-height: 22px; }
 .nokta { transition: scale 0.3s ease, opacity 0.3s ease; }
 .harita::before, .eksen { transition: opacity 0.3s ease; }
 .tat:has(.nokta:hover, .nokta:focus, .tat-liste li:hover) .harita::before { opacity: 0.2; }
-.tat:has(.n1:hover, .n1:focus, .l1:hover) .n4:not(:hover, :focus),
-.tat:has(.n3:hover, .n3:focus, .l3:hover) .n5:not(:hover, :focus),
-.tat:has(.n5:hover, .n5:focus, .l5:hover) .n3:not(:hover, :focus) { opacity: 0; }
-@container (max-width: 700px) {
-  .tat:has(.n3:hover, .n3:focus, .l3:hover, .n5:hover, .n5:focus, .l5:hover) .sol-yazi,
-  .tat:has(.n1:hover, .n1:focus, .l1:hover, .n4:hover, .n4:focus, .l4:hover) .sag-yazi,
-  .tat:has(.n2:hover, .n2:focus, .l2:hover) .n4:not(:hover, :focus),
-  .tat:has(.n4:hover, .n4:focus, .l4:hover) .n2:not(:hover, :focus) { opacity: 0; }
+@media (width > 900px) {
+  .tat:has(.n1:hover, .n1:focus, .l1:hover) .n4:not(:hover, :focus),
+  .tat:has(.n3:hover, .n3:focus, .l3:hover) .n5:not(:hover, :focus),
+  .tat:has(.n5:hover, .n5:focus, .l5:hover) .n3:not(:hover, :focus) { opacity: 0; }
+  @container (max-width: 700px) {
+    .tat:has(.n3:hover, .n3:focus, .l3:hover, .n5:hover, .n5:focus, .l5:hover) .sol-yazi,
+    .tat:has(.n1:hover, .n1:focus, .l1:hover, .n4:hover, .n4:focus, .l4:hover) .sag-yazi,
+    .tat:has(.n2:hover, .n2:focus, .l2:hover) .n4:not(:hover, :focus),
+    .tat:has(.n4:hover, .n4:focus, .l4:hover) .n2:not(:hover, :focus) { opacity: 0; }
+  }
+}
+/* Telefon ve tablet: kart kuculur ve bos olan yone acilir.
+   Oteki noktalar hep gorunur, birinden digerine dogrudan dokunulur */
+@media (max-width: 900px) {
+  .balon {
+    --en: 128px;
+    left: clamp(var(--en) / 2 + 8px, var(--x), 100% - var(--en) / 2 - 8px);
+    left: round(clamp(var(--en) / 2 + 8px, var(--x), 100% - var(--en) / 2 - 8px), 2px);
+    width: var(--en);
+    padding: 6px 6px 8px;
+    border-radius: 14px;
+    font-size: 14px;
+    line-height: 18px;
+  }
+  .balon img { height: 74px; margin-bottom: 6px; border-radius: 9px; }
+  .b3 { translate: -50% calc(-100% - 28px); } /* ustune */
+  .b4 { translate: -50% 26px; } /* altina */
+  .b1, .b5 { left: var(--x); left: round(var(--x), 2px); translate: 28px -50%; } /* sagina */
+  @container (max-width: 620px) {
+    .balon { --en: 112px; }
+    .balon img { height: 66px; }
+    .b1 { translate: calc(-100% - 28px) -98px; } /* sol ustune */
+    .b2 { left: 48%; left: round(48%, 2px); }
+    .b5 { translate: 28px -34px; }
+    .tat:has(.n1:hover, .n1:focus, .l1:hover, .n3:hover, .n3:focus, .l3:hover) .ust-yazi { opacity: 0; }
+  }
 }
 
 /* ---------- Favoriler: fiyat ---------- */
